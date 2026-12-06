@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "wybeladdons",
+	"version": "${version}",
+	"name": "WybelAddons",
+	"description": "A Wynncraft mod",
+	"authors": [
+		"cbwln"
+	],
+	"contact": {
+		"homepage": "https://github.com/cbwln/WybelAddons",
+		"sources": "https://github.com/cbwln/WybelAddons"
+	},
+	"license": "MIT",
+	"icon": "assets/wybeladdons/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			{
+				"value": "com.cbwln.wybeladdons.WybelAddons",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		"wybeladdons.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	}
+}
